@@ -1,5 +1,3 @@
-# Unity-xapi-publisher 2019
-
 ## How to install:
 
 ### Step 1: Download and extract
@@ -78,6 +76,8 @@ public class PlayerPrefSetter : MonoBehaviour
 
 ![10_set-player-prefs_0](https://user-images.githubusercontent.com/3114263/205397220-0d8446f7-ff29-4b67-9641-0d6596ac94b2.png)
 ![10_set-player-prefs_1](https://user-images.githubusercontent.com/3114263/205397706-50ff29d5-ff2a-495b-81f0-8577ac40369c.png)
+
+### Step 8: Check things are up and running
 
 Once everything is ready to go run the game. Upon start it should immediately fire a statement at whatever LRS you pointed at. You should see the following data in the debug log and also you can check the LRS for the statements that came through.
 
